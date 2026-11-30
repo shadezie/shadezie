@@ -35,10 +35,12 @@ figuring out where the design work ends and the building starts. turns out it do
 
 nobody asked for this. i wanted it to exist.
 
-#### [design-tool](https://github.com/shadezie/design-tool)
+#### [Offpx](https://github.com/shadezie/Offpx)
 
-figma-style inspection for any website — type styles, spacing, and element
-measurement, right in chrome.
+finds where the build drifted from the design. measures spacing, reveals type,
+colour and layout, and checks any live site at any screen size, right in chrome.
+
+[offpx.com](https://offpx.com) · [add to chrome](https://offpx.com/install)
 
 <p align="center">
   <picture>

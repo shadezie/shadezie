@@ -6,7 +6,7 @@ Each piece has a light and a dark variant, transparent background, swapped
 by <picture> on GitHub's theme.
 
   hero-*.svg        the nameplate that sits under the banner
-  inspect-*.svg     what design-tool actually does, drawn
+  inspect-*.svg     what Offpx actually does, drawn
   process-*.svg     how i work — the mess resolving into meaning
 
 Run:  python3 assets/generate.py
